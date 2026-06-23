@@ -1,0 +1,25 @@
+services:
+  - name: 管理后台
+    icon: 🚀
+    internal_url: http://192.168.1.100:8080
+    external_url: https://admin.example.com
+  - name: 用户门户
+    icon: 👤
+    internal_url: http://192.168.1.101:3000
+    external_url: https://portal.example.com
+  - name: 数据看板
+    icon: 📊
+    internal_url: http://192.168.1.200:5000
+    external_url: https://dashboard.example.com
+  - name: API 文档
+    icon: 📝
+    internal_url: http://192.168.1.103:8000
+    external_url: https://api.example.com/docs
+  - name: 监控系统
+    icon: 🔍
+    internal_url: http://192.168.1.104:9090
+    external_url: https://monitor.example.com
+  - name: 日志中心
+    icon: 📋
+    internal_url: http://192.168.1.105:5601
+    external_url: https://logs.example.com

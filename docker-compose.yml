@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  home-page:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: home-page
+    ports:
+      - "5173:80"
+    volumes:
+      - ./config:/usr/share/nginx/html/config
+    environment:
+      - TZ=Asia/Shanghai
+    restart: unless-stopped
